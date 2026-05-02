@@ -1,0 +1,1 @@
+/Users/sergeivysotski/Documents/Projects/rotation-shopify-theme/AGENTS.md
